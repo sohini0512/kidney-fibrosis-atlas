@@ -2,11 +2,25 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
-Replication and extension of kidney cell state atlas analysis for chronic kidney disease (CKD) fibrosis research.
+Exploratory analysis of kidney cell states and fibrotic microenvironment in chronic kidney disease (CKD).
+
+## Disclaimer
+
+**This project is for educational and practice purposes only.**
+
+- This is a learning exercise to practice single-cell and spatial transcriptomics analysis techniques
+- Results are exploratory and have **not been validated** for research or clinical use
+- This is **not** a production-ready pipeline and should not be used for medical decisions
+- All methods are based on published literature but implementations may be simplified
+- No warranties are provided regarding accuracy, completeness, or fitness for any purpose
+
+**For actual research applications**, please refer to the original publications and validated pipelines from Lake et al. and Abedini et al.
 
 ## Overview
 
-This repository contains a complete computational pipeline for analyzing single-cell and spatial transcriptomics data from human kidney tissue, with a focus on identifying therapeutic targets for CKD fibrosis. The analysis replicates key findings from Lake et al. and extends them with fibrotic microenvironment (FME) identification based on Abedini et al.
+This repository contains an **exploratory computational pipeline** for practicing single-cell and spatial transcriptomics analysis using publicly available human kidney data. The analysis demonstrates key concepts from Lake et al. and Abedini et al., focusing on injury state scoring and fibrotic microenvironment (FME) identification.
+
+**Note:** This is a partial implementation for learning purposes. Some analyses are simplified or use subset data.
 
 ## Key References
 
@@ -221,6 +235,8 @@ If you use this code, please cite:
 
 This project is licensed under the MIT License - see the LICENSE file for details.
 
+**THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.** This code is for educational purposes only and is not intended for clinical or diagnostic use.
+
 ## Acknowledgments
 
 - Kidney Precision Medicine Project (KPMP) for data generation
@@ -229,4 +245,4 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 ## Contact
 
-For questions about this analysis pipeline, please open an issue on GitHub.
+This is a personal practice project. For questions, please open an issue on GitHub.
