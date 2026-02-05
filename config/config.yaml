@@ -1,0 +1,33 @@
+project:
+  name: kidney-ckd-sc-spatial-quickwin
+  seed: 7
+
+paths:
+  raw: data/raw
+  interim: data/interim
+  processed: data/processed
+  results_figures: results/figures
+  results_tables: results/tables
+
+dataset:
+  # Put your downloaded single-cell h5ad here:
+  sc_input_h5ad: data/raw/lake_sc.h5ad
+  sc_subset_h5ad: data/interim/lake_subset.h5ad
+  sc_processed_h5ad: data/processed/lake_sc_processed.h5ad
+
+  # Optional: Visium / spatial h5ad:
+  spatial_input_h5ad: data/raw/lake_visium.h5ad
+  spatial_processed_h5ad: data/processed/lake_spatial_processed.h5ad
+
+qc:
+  min_genes: 200
+  min_counts: 500
+  max_pct_mt: 20
+  subset_cells: null  # No subsetting - use all cells
+
+schema:
+  # These are auto-detected where possible. If detection fails, edit these.
+  # Prioritized based on Lake et al. dataset structure
+  celltype_col_candidates: [celltype, cell_type, subclass.l2, subclass.l1, annotation, subclass, subclass_lvl3, cell_type_lvl3]
+  condition_col_candidates: [disease, diseasetype, condition, diagnosis, group]
+  patient_col_candidates: [donor_id, SpecimenID, patient, patient_id, individual, subject]

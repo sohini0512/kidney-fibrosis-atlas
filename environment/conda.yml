@@ -1,0 +1,29 @@
+name: kidney_sc_spatial
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.11
+  - pip
+  - numpy
+  - pandas
+  - scipy
+  - scikit-learn
+  - matplotlib
+  - seaborn
+  - jupyterlab
+  - ipykernel
+  - anndata
+  - scanpy>=1.9
+  - harmonypy
+  - leidenalg
+  - umap-learn
+  - statsmodels
+  - pip:
+      - squidpy
+      - gseapy
+      - decoupler
+      - celltypist
+      - shap
+      - pyyaml
+      - rich
